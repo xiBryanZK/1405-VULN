@@ -2,7 +2,7 @@
 
 ## Credits
 
-- **mansoor0x** — original userland + kernel exploit (`exlpo`): WebKit CSSFontFace UAF, DCE race, fake socket/file, kernel R/W, root and payload. All credit for the original exploit is his.
+- **mansoor0x** — original exploit (userland + kernel), `exlpo`. All credit for the original exploit is his.
   - https://github.com/mansoor0x/exlpo
 - **SiSTRo** — GoldHEN 2.4b19.3.
 - **xiBryan** — fork, fixes and optimizations (this version).
