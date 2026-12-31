@@ -7,8 +7,6 @@
 - **SiSTRo** — GoldHEN 2.4b19.3.
 - **xiBryan** — fork, fixes and optimizations (this version).
 
-We did not write the original exploit; we only fixed bugs and optimized it.
-
 ## Fixes
 
 - **LOGSOCK**: `connect()` to `127.0.0.1:1` (fails immediately, no TCP timeout stall).
