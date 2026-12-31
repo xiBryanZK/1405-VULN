@@ -5,7 +5,7 @@
 - **mansoor0x** — original exploit (userland + kernel), `exlpo`. All credit for the original exploit is his.
   - https://github.com/mansoor0x/exlpo
 - **SiSTRo** — GoldHEN 2.4b19.3.
-- **xiBryan** — fork, fixes and optimizations (this version).
+- **xiBryan** — fork and fixes.
 
 ## Fixes
 
